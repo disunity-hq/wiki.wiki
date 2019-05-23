@@ -19,16 +19,16 @@ A Unity Editor extension for developing and exporting mods in the Disunity forma
 
 The mod loader consists of two parts:
 
-- Pre-loader
+- Pre-loader:
   The Pre-loader is implemented as a Bepin patcher, similar to how Bepinex.Monomod.Loader is implemented today. It loads Preload Assemblies from a mod. Preload Assemblies are able to modify other assemblies before they are loaded into memory by the game or Runtime Assemblies. 
-- Runtime Loader
+- Runtime Loader:
   The Runtime Loader is implemented as a Bepin plugin, similar to how Multimod is implemented today. It loads Runtime Assemblies from a mod. Runtime Assemblies are loaded after a game has started and is able to use runtime patches, detouring and otherwise be able to interact with game systems.
 
 Both components are built upon a core that is aware of the Disunity mod format, can handle versioning, depenendencies and other rich semantics.
 
 ## Manager
 
-The mod manager is a native desktop application built upon Electron. It is fully aware of the Disunit mod format. It can:
+The mod manager is a native desktop application built upon Electron. It is fully aware of the Disunity mod format. It can:
 
 - Activate the managing of any installed Unity game
 - Browse and show information of mods available on the store
